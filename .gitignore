@@ -1,0 +1,15 @@
+# Local dependencies and Cloudflare development state
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+*.sqlite*
+*.db
+*.sql
+*.log
+coverage/
+.DS_Store
+
+# Local exports and deployment archives
+*.csv
+*.zip
