@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c0d">
+  <meta name="description" content="Fiscaily is a daily finance workbook for students. Learn one short idea, then use it in a real decision.">
+  <title>Fiscaily — Your workbook</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preload" href="./assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./course.css">
+  <script type="module" src="./app.js?v=2"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#home" aria-label="Fiscaily home"><img src="./assets/fiscaily.svg" width="26" height="30" alt=""><span>Fiscaily</span></a>
+      <nav class="topnav" aria-label="Workbook"><span class="nav-glide" aria-hidden="true"></span>
+        <a class="nav-link" href="#home" data-nav="home"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#home"></use></svg><span>Home</span></a>
+        <a class="nav-link" href="#skills" data-nav="skills"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#skill"></use></svg><span>Daily skill</span></a>
+        <a class="nav-link" href="#tree" data-nav="tree"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#tree"></use></svg><span>Skill tree</span></a>
+        <a class="nav-link" href="#archive" data-nav="archive"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#archive"></use></svg><span>Archive</span></a>
+        <a class="nav-link" href="#bookmarks" data-nav="bookmarks"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#bookmark"></use></svg><span>Bookmarks</span></a>
+        <a class="nav-link" href="#glossary" data-nav="glossary"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#readings"></use></svg><span>Glossary</span></a>
+      </nav>
+      <button class="btn secondary" id="account">Sign in</button>
+      <dialog id="profile" class="panel" aria-label="Fiscaily account"></dialog>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1"><noscript><h1>Fiscaily</h1><p>Enable JavaScript to open your daily finance workbook.</p></noscript></main>
+  <footer class="shell site-footer"><span class="footer-brand"><img src="./assets/fiscaily.svg" width="12" height="14" alt=""> Fiscaily</span><a href="#glossary">Glossary</a><a href="https://www.instagram.com/fiscaily/">@fiscaily</a></footer>
+</body>
+</html>
