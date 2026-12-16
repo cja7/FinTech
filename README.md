@@ -65,4 +65,4 @@ The dashboard counts distinct browsers, which can differ from the number of stud
 
 Email password recovery is not implemented. The tests check prompt completeness for the first 365 scheduled days, with independent numeric checks for the first seven. More coverage is planned in the [roadmap](docs/roadmap.md).
 
-Built by [cja7](https://github.com/cja7) with AI-assisted development. The bundled Inter font includes its [SIL Open Font License](public/assets/Inter-LICENSE.txt).
+Built by [cja7](https://github.com/cja7). The bundled Inter font includes its [SIL Open Font License](public/assets/Inter-LICENSE.txt).
